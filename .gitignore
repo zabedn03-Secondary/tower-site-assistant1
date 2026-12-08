@@ -9,5 +9,6 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 
-# Evaluation outputs include the workshop's expected answers (traces), which stay out of the repo
-outputs/evaluation/
+# Evaluation: the results CSVs are committed; traces.json repeats the workshop's expected answers
+# verbatim (case definitions), so it stays out of the repo (it is included in the submission zip)
+outputs/evaluation/traces*.json

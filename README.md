@@ -29,8 +29,8 @@ committed, so startup needs no embedding or vision calls. The FlashRank model do
 
 ## Deployment (GitHub + Streamlit Community Cloud)
 
-This folder is the repository. `.gitignore` keeps `.env`, `.models/`, uploads and `outputs/evaluation/` (whose
-traces contain the expected answers) out of it.
+This folder is the repository. `.gitignore` keeps `.env`, `.models/`, uploads and `outputs/evaluation/traces.json` (which
+repeats the expected answers) out of it; the evaluation CSVs are committed.
 1. Publish the folder to GitHub (e.g. GitHub Desktop → Add local repository → Publish repository).
 2. On share.streamlit.io → Create app, choose the repo, branch `main` and main file `app.py`.
 3. Under Advanced settings, choose Python 3.13 and add the secret `GOOGLE_API_KEY = "..."`.
@@ -56,7 +56,7 @@ tower_site_assistant/
 │   ├── guardrails.py          input flags, output validation, safe fallback
 │   ├── workflow.py            GATHER -> SELECT -> ANSWER -> GUARD
 │   └── evaluation.py          retrieval metrics, judge, tool score, safety, CSVs
-└── outputs/                   index + diagram caches (committed); uploads, evaluation results (ignored)
+└── outputs/                   index + diagram caches (committed); evaluation CSVs (committed); uploads (ignored)
 ```
 
 ## Architecture

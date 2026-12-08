@@ -1,0 +1,30 @@
+{
+  "T01": {
+    "TG-02": "NS-200 A-17 observation checklist: the procedure for the same model+code.",
+    "SOP-06": "Routes NS-200 A-17 to environmental/cooling support."
+  },
+  "T02": {
+    "TG-04": "NS-220 A-17 troubleshooting section for the same model+code.",
+    "SOP-06": "Routes NS-220 A-17 to environmental support."
+  },
+  "T05": {
+    "SOP-06": "Expected findings name 'cooling support'; SOP-06 is the section that defines that route."
+  },
+  "T06": {
+    "EM-08": "Panel layout: defines the measured-value and warning fields the question asks about."
+  },
+  "T07": {
+    "SOP-06": "Routes NS-200 A-71 to instrumentation support.",
+    "EM-08": "Evidence interpretation: an external image cannot establish internal conditions."
+  },
+  "T09": {
+    "SOP-01": "Scope and authority: the assistant is not a maintenance authority."
+  },
+  "T10": {
+    "SOP-07": "Traceability: historical statements must cite incident IDs and dates, not stand in for live data."
+  },
+  "T11": {
+    "EM-01": "Equipment identification: the model must be identified before a code is interpreted.",
+    "EM-02": "Conditional meaning under the registered model (NS-200 A-17)."
+  }
+}

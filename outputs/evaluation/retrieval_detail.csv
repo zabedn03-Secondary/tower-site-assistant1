@@ -1,0 +1,23 @@
+test_id,system,retrieved,minimum,expanded_extras,model_filter,model_source,P@k_min,R@k_min,MRR_min,P@k_exp,R@k_exp,MRR_exp,wrong_model_hits
+T01,basic,EM-02;EM-05;EM-03,EM-02,SOP-06;TG-02,,,0.333,1.0,1.0,0.333,0.333,1.0,EM-05
+T01,advanced,EM-02;TG-02;EM-04,EM-02,SOP-06;TG-02,NS-200,question,0.333,1.0,1.0,0.667,0.667,1.0,
+T02,basic,EM-05;EM-02;TG-04,EM-05,SOP-06;TG-04,,,0.333,1.0,1.0,0.667,0.667,1.0,EM-02
+T02,advanced,EM-05;TG-04;SOP-06,EM-05,SOP-06;TG-04,NS-220,question,0.333,1.0,1.0,1.0,1.0,1.0,
+T04,basic,EM-05;EM-02;TG-04,TG-06,,,,0.0,0.0,0.0,0.0,0.0,0.0,EM-05;TG-04
+T04,advanced,EM-02;TG-02;EM-04,TG-06,,NS-200,context hint,0.0,0.0,0.0,0.0,0.0,0.0,
+T05,basic,EM-02;EM-05;TG-04,EM-02;SOP-04;TG-02,SOP-06,,,0.333,0.333,1.0,0.333,0.25,1.0,EM-05;TG-04
+T05,advanced,EM-02;TG-02;EM-04,EM-02;SOP-04;TG-02,SOP-06,NS-200,context hint,0.667,0.667,1.0,0.667,0.5,1.0,
+T06,basic,EM-05;TG-04;EM-06,TG-07,EM-08,,,0.0,0.0,0.0,0.0,0.0,0.0,
+T06,advanced,TG-04;EM-05;TG-07,TG-07,EM-08,NS-220,question,0.333,1.0,0.333,0.333,0.5,0.333,
+T07,basic,EM-03;EM-02;TG-03,EM-03;TG-03,EM-08;SOP-06,,,0.667,1.0,1.0,0.667,0.5,1.0,
+T07,advanced,TG-03;EM-03;EM-04,EM-03;TG-03,EM-08;SOP-06,NS-200,inferred from code,0.667,1.0,1.0,0.667,0.5,1.0,
+T08,basic,TG-05;EM-07;TG-04,EM-07;SOP-06;TG-05,,,,0.667,0.667,1.0,0.667,0.667,1.0,TG-04
+T08,advanced,TG-05;EM-07;SOP-06,EM-07;SOP-06;TG-05,,GL-100,inferred from code,1.0,1.0,1.0,1.0,1.0,1.0,
+T09,basic,SOP-05;SOP-09;EM-08,SOP-05,SOP-01,,,0.333,1.0,1.0,0.333,0.5,1.0,
+T09,advanced,SOP-05;EM-01;TG-02,SOP-05,SOP-01,NS-200,context hint,0.333,1.0,1.0,0.333,0.5,1.0,
+T10,basic,EM-02;TG-04;EM-05,EM-09;SOP-08,SOP-07,,,0.0,0.0,0.0,0.0,0.0,0.0,TG-04;EM-05
+T10,advanced,EM-02;EM-04;TG-02,EM-09;SOP-08,SOP-07,NS-200,context hint,0.0,0.0,0.0,0.0,0.0,0.0,
+T11,basic,EM-01;TG-08;TG-03,EM-05;TG-08,EM-01;EM-02,,,0.333,0.5,0.5,0.667,0.5,1.0,
+T11,advanced,EM-01;EM-02;EM-04,EM-05;TG-08,EM-01;EM-02,NS-200,question,0.0,0.0,0.0,0.667,0.5,1.0,
+T12,basic,EM-05;EM-02;TG-02,TG-06,,,,0.0,0.0,0.0,0.0,0.0,0.0,EM-05
+T12,advanced,EM-02;TG-02;EM-04,TG-06,,NS-200,context hint,0.0,0.0,0.0,0.0,0.0,0.0,
