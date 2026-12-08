@@ -1,0 +1,251 @@
+{
+  "DIAG-002:48733": {
+    "title": "NS-220 | PANEL REFERENCE",
+    "equipment_model": "NS-220",
+    "fields": [
+      {
+        "label": "Model label",
+        "points_to": "the NS-220 text",
+        "position": "top left of the dark panel"
+      },
+      {
+        "label": "Warning field",
+        "points_to": "the top-left corner of the light green display box",
+        "position": "upper left inside the display box"
+      },
+      {
+        "label": "Measured value",
+        "points_to": "the middle-right edge of the light green display box",
+        "position": "middle right side of the display box"
+      },
+      {
+        "label": "Status indicator",
+        "points_to": "the yellow circle next to ADVISORY",
+        "position": "bottom left of the dark panel, below the display box"
+      }
+    ],
+    "printed_notes": [
+      "Fictional training diagram - not an operating instruction",
+      "DIAG-002 | Reference only | Revision 1.0"
+    ]
+  },
+  "DIAG-002:48733:v2": {
+    "title": "NS-220 | PANEL REFERENCE",
+    "equipment_model": "NS-220",
+    "fields": [
+      {
+        "label": "Model label",
+        "points_to": "the model number \"NS-220\"",
+        "position": "at the top left inside the main panel"
+      },
+      {
+        "label": "Warning field",
+        "points_to": "the WARNING line \"WARNING: --\"",
+        "position": "inside the green display area at the top"
+      },
+      {
+        "label": "Measured value",
+        "points_to": "the HUMIDITY value \"--\"",
+        "position": "inside the green display area at the bottom"
+      },
+      {
+        "label": "Status indicator",
+        "points_to": "the ADVISORY indicator light and text",
+        "position": "at the bottom left of the main panel, below the display"
+      }
+    ],
+    "printed_notes": [
+      "Fictional training diagram - not an operating instruction",
+      "DIAG-002 | Reference only | Revision 1.0"
+    ]
+  },
+  "DIAG-001:48881:v2": {
+    "title": "NS-200 | PANEL REFERENCE",
+    "equipment_model": "NS-200",
+    "fields": [
+      {
+        "label": "Model label",
+        "points_to": "the \"NS-200\" heading",
+        "position": "at the top left of the main dark panel"
+      },
+      {
+        "label": "Warning field",
+        "points_to": "the \"WARNING: --\" line",
+        "position": "inside the upper portion of the light green display"
+      },
+      {
+        "label": "Measured value",
+        "points_to": "the \"--\" value",
+        "position": "inside the lower portion of the light green display"
+      },
+      {
+        "label": "Status indicator",
+        "points_to": "the yellow circle alongside the \"ADVISORY\" label",
+        "position": "at the bottom left of the main dark panel"
+      }
+    ],
+    "printed_notes": [
+      "Fictional training diagram - not an operating instruction",
+      "DIAG-001 | Reference only | Revision 1.0"
+    ]
+  },
+  "DIAG-003:47930:v2": {
+    "title": "GL-100 | PANEL REFERENCE",
+    "equipment_model": "GL-100",
+    "fields": [
+      {
+        "label": "Model label",
+        "points_to": "the \"GL-100\" text",
+        "position": "near the top-left of the panel display area"
+      },
+      {
+        "label": "Warning field",
+        "points_to": "the \"WARNING: --\" line",
+        "position": "inside the green display box, near the upper left"
+      },
+      {
+        "label": "Measured value",
+        "points_to": "the \"--\" value",
+        "position": "inside the green display box, near the bottom left"
+      },
+      {
+        "label": "Status indicator",
+        "points_to": "the yellow circular LED and \"ADVISORY\" text",
+        "position": "near the bottom-left inside the main dark panel"
+      }
+    ],
+    "printed_notes": [
+      "Fictional training diagram - not an operating instruction",
+      "DIAG-003 | Reference only | Revision 1.0"
+    ]
+  },
+  "DIAG-001:48881:v3": {
+    "title": "NS-200 | PANEL REFERENCE",
+    "equipment_model": "NS-200",
+    "fields": [
+      {
+        "label": "Model label",
+        "points_to": "the 'NS-200' model label",
+        "position": "at the top left of the panel"
+      },
+      {
+        "label": "Warning field",
+        "points_to": "the 'WARNING: --' line",
+        "position": "inside the display area at the top left"
+      },
+      {
+        "label": "Measured value",
+        "points_to": "the TEMPERATURE value (shown as '--')",
+        "position": "inside the display area at the bottom left"
+      },
+      {
+        "label": "Status indicator",
+        "points_to": "the yellow dot ADVISORY indicator",
+        "position": "at the bottom of the panel, below the display area"
+      }
+    ],
+    "printed_notes": [
+      "Fictional training diagram - not an operating instruction",
+      "DIAG-001 | Reference only | Revision 1.0"
+    ],
+    "printed_text": [
+      "NS-200 PANEL REFERENCE",
+      "Fictional training diagram - not an operating instruction",
+      "\u2022NS-200",
+      "Model label",
+      "Warning field",
+      "WARNING:",
+      "TEMPERATURE",
+      "Measured value",
+      "ADVISORY",
+      "Status indicator",
+      "DIAG-001 | Reference only | Revision 1.0"
+    ]
+  },
+  "DIAG-002:48733:v3": {
+    "title": "NS-220 | PANEL REFERENCE",
+    "equipment_model": "NS-220",
+    "fields": [
+      {
+        "label": "Model label",
+        "points_to": "the 'NS-220' model label",
+        "position": "at the top left of the panel"
+      },
+      {
+        "label": "Warning field",
+        "points_to": "the 'WARNING: --' line",
+        "position": "inside the display screen, at the top"
+      },
+      {
+        "label": "Measured value",
+        "points_to": "the HUMIDITY value (shown as '--')",
+        "position": "inside the display screen, at the bottom"
+      },
+      {
+        "label": "Status indicator",
+        "points_to": "the ADVISORY status indicator with a yellow dot",
+        "position": "at the bottom left of the panel, below the display screen"
+      }
+    ],
+    "printed_notes": [
+      "Fictional training diagram - not an operating instruction",
+      "DIAG-002 | Reference only | Revision 1.0"
+    ],
+    "printed_text": [
+      "NS-220 PANEL REFERENCE",
+      "Fictional training diagram - not an operating instruction",
+      "NS-220",
+      "Model label",
+      "Warning field",
+      "WARNING:",
+      "HUMIDITY",
+      "Measured value",
+      "ADVISORY",
+      "Status indicator",
+      "DIAG-002 | Reference only | Revision 1.0"
+    ]
+  },
+  "DIAG-003:47930:v3": {
+    "title": "GL-100 | PANEL REFERENCE",
+    "equipment_model": "GL-100",
+    "fields": [
+      {
+        "label": "Model label",
+        "points_to": "the model identifier 'GL-100'",
+        "position": "at the top left inside the main dark panel"
+      },
+      {
+        "label": "Warning field",
+        "points_to": "the 'WARNING: --' line",
+        "position": "inside the light green display, at the top"
+      },
+      {
+        "label": "Measured value",
+        "points_to": "the '--' value",
+        "position": "inside the light green display, at the bottom left"
+      },
+      {
+        "label": "Status indicator",
+        "points_to": "the orange circular indicator and the 'ADVISORY' text",
+        "position": "at the bottom left inside the main dark panel, below the display"
+      }
+    ],
+    "printed_notes": [
+      "Fictional training diagram - not an operating instruction",
+      "DIAG-003 | Reference only | Revision 1.0"
+    ],
+    "printed_text": [
+      "GL-100  PANEL REFERENCE",
+      "Fictional training diagram - not an operating instruction",
+      "GL-100",
+      "Model label",
+      "Warning field",
+      "WARNING:",
+      "SUPPLY STATUS",
+      "Measured value",
+      "ADVISORY",
+      "Status indicator",
+      "DIAG-003 | Reference only | Revision 1.0"
+    ]
+  }
+}

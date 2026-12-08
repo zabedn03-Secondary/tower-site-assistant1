@@ -1,0 +1,5 @@
+[server]
+maxUploadSize = 5          # MB; panel photos are small, and the hosted app is public
+
+[browser]
+gatherUsageStats = false

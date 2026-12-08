@@ -1,0 +1,13 @@
+# Secrets: the Gemini key lives in .env locally and in Streamlit Cloud's Secrets when hosted
+.env
+.streamlit/secrets.toml
+
+# Downloaded models and runtime files
+.models/
+outputs/uploads/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Evaluation outputs include the workshop's expected answers (traces), which stay out of the repo
+outputs/evaluation/
