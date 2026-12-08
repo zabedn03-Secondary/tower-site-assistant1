@@ -1,5 +1,7 @@
 # Tower Site Assistant
 
+**Live app:** https://tower-site-assistant1.streamlit.app/
+
 A read-only support assistant for field engineers, built on the **fictional** `Tower_Site_Workshop` dataset.
 The main question it answers:
 
